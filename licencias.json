@@ -1,0 +1,6 @@
+{
+  "DEMO-0001": { "activa": true,  "plan": "Profesional", "usuarios": 10, "hasta": "2027-12-31" },
+  "MZT-4F7K":  { "activa": true,  "plan": "Profesional", "usuarios": 10, "hasta": "2027-01-31" },
+  "EJM-9Q2B":  { "activa": false, "plan": "Básico",      "usuarios": 3,  "hasta": "2026-11-30",
+                 "mensaje": "Licencia dada de baja. Tus documentos siguen en el Archivo. Contacta con Carpgestion para reactivarla." }
+}
